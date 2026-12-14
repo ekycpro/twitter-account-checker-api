@@ -1,5 +1,5 @@
-# eKYC Pro Twitter Checker API
-> Official integration context generated from the checked API expansion manifest.
+# eKYC Pro X (Twitter) Checker API
+The eKYC Pro X (Twitter) Checker API accepts an E.164 phone number and returns a synchronous JSON response.
 
 ## Canonical resources
 - [twitter](https://docs.ekycpro.com/twitter-number-checker)
@@ -12,11 +12,11 @@
 - Current prices are not embedded; use the official pricing page.
 
 ## Products
-- `twitter`: Twitter Checker · input `phone` · fields: id, identifier, registered, billed, cost, cost_usd
+- `twitter`: X (Twitter) Checker · input `phone` · fields: id, identifier, registered, billed, cost, cost_usd
 
 ## Safety
 - Process only identifiers you are authorized to verify.
 - Do not expose API keys in browser code or commit secrets.
-- An undetermined result is not a confirmed negative.
+- A NOT_FOUND response is inconclusive and unbilled. Do not count it as a negative result.
 
-Last reviewed: 2026-08-18.
+Last reviewed: 2026-12-14.

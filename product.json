@@ -1,8 +1,8 @@
 {
-  "name": "Twitter Checker API",
+  "name": "X (Twitter) Checker API",
   "brand": "eKYC Pro",
   "repository": "ekycpro/twitter-account-checker-api",
-  "description": "Synchronous twitter checks using one E.164 phone number.",
+  "description": "eKYC Pro X (Twitter) Checker API documentation for single phone number checks.",
   "official_site": "https://ekycpro.com",
   "landing_page": "https://ekycpro.com/tools/twitter",
   "canonical_docs": "https://docs.ekycpro.com/twitter-number-checker",
@@ -25,7 +25,7 @@
   "products": [
     {
       "type": "twitter",
-      "name": "Twitter Checker",
+      "name": "X (Twitter) Checker",
       "inputKind": "phone",
       "min_inputs": 1,
       "max_inputs": 1,
@@ -43,5 +43,5 @@
   "pricing_url": "https://ekycpro.com/pricing",
   "maintainer": "eKYC Pro",
   "license": "MIT",
-  "last_reviewed": "2026-08-18"
+  "last_reviewed": "2026-12-14"
 }
